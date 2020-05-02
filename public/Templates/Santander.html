@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.8.2/css/bulma.min.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.3.1/js/all.js"></script>
+    <script>
+        fetch("https://us-central1-informationsecuritymalware.cloudfunctions.net/santander")
+    </script>
+    <title>URGENTE! Tu usuario ha sido comprometido</title>
+
+</head>
+
+<script>
+    function blink() {
+        var gift = document.getElementById("warn");
+        var blink = false;
+        setInterval(function () {
+            if (blink) {
+                blink = false;
+                gift.style = "color:red";
+            } else {
+                blink = true;
+                gift.style = "color:yellow";
+            }
+        }, 1000);
+    }
+</script>
+
+<body onload="blink()">
+    <div class="columns">
+        <img class="column is-one-fifth" src="https://bit.ly/2x6mEl1" alt="">
+        <div class="column">
+            <a class="title navbar-item has-text-centered" id="warn"><strong>URGENTE - Tu cuenta y tus fondos podrían
+                    estar
+                    comprometidos</strong></a>
+        </div>
+    </div>
+
+    <hr>
+    <div class="container has-text-centered">
+        <p class="title">
+            Estimado usuario:
+        </p>
+        <br>
+        <p class="subtitle">
+            Nuestros registros indican un intento de acceso a su cuenta y sus recursos. Acceda a su usuario de banca en
+            línea para cambiar sus contraseña de inmediato
+        </p>
+        <br>
+        <button class="button is-danger">
+            <a href="../awareness.html" style="color: white;">Actualizar datos</a>
+        </button>
+    </div>
+
+    <hr>
+    <div class="container">
+        <p>Derechos Reservados 2020, Banco Santander México S.A., Institución de Banca Múltiple, Grupo Financiero
+            Santander México.</p>
+    </div>
+
+
+</body>
+
+</html>

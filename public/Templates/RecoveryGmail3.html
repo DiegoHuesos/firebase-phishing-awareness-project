@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es-419" dir="ltr">
+
+<head>
+    <base href="">
+    <script>
+        fetch("https://us-central1-informationsecuritymalware.cloudfunctions.net/gmailThree")
+    </script>
+
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="shortcut icon" href="//www.google.com/favicon.ico" />
+
+    <meta content="width=300, initial-scale=1" name="viewport">
+    <meta name="google" value="notranslate">
+    <meta name="robots" content="noindex">
+    <meta name="google-site-verification" content="LrdTUW9psUAMbh4Ia074-BPEVmcpBxF6Gwf0MSgQXZs">
+    <title>Cuentas de Google</title>
+
+    <style>
+        /* cyrillic-ext */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 300;
+            src: local('Open Sans Light'), local('OpenSans-Light'), url(//fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OX-hpKKSTj5PW.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+
+        /* cyrillic */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 300;
+            src: local('Open Sans Light'), local('OpenSans-Light'), url(//fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OVuhpKKSTj5PW.woff2) format('woff2');
+            unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+        }
+
+        /* greek-ext */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 300;
+            src: local('Open Sans Light'), local('OpenSans-Light'), url(//fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OXuhpKKSTj5PW.woff2) format('woff2');
+            unicode-range: U+1F00-1FFF;
+        }
+
+        /* greek */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 300;
+            src: local('Open Sans Light'), local('OpenSans-Light'), url(//fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OUehpKKSTj5PW.woff2) format('woff2');
+            unicode-range: U+0370-03FF;
+        }
+
+        /* vietnamese */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 300;
+            src: local('Open Sans Light'), local('OpenSans-Light'), url(//fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OXehpKKSTj5PW.woff2) format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+        }
+
+        /* latin-ext */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 300;
+            src: local('Open Sans Light'), local('OpenSans-Light'), url(//fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OXOhpKKSTj5PW.woff2) format('woff2');
+            unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+
+        /* latin */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 300;
+            src: local('Open Sans Light'), local('OpenSans-Light'), url(//fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OUuhpKKSTjw.woff2) format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+
+        /* cyrillic-ext */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Open Sans'), local('OpenSans'), url(//fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFWJ0bf8pkAp6a.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+
+        /* cyrillic */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Open Sans'), local('OpenSans'), url(//fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFUZ0bf8pkAp6a.woff2) format('woff2');
+            unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+        }
+
+        /* greek-ext */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Open Sans'), local('OpenSans'), url(//fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFWZ0bf8pkAp6a.woff2) format('woff2');
+            unicode-range: U+1F00-1FFF;
+        }
+
+        /* greek */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Open Sans'), local('OpenSans'), url(//fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFVp0bf8pkAp6a.woff2) format('woff2');
+            unicode-range: U+0370-03FF;
+        }
+
+        /* vietnamese */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Open Sans'), local('OpenSans'), url(//fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFWp0bf8pkAp6a.woff2) format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+        }
+
+        /* latin-ext */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Open Sans'), local('OpenSans'), url(//fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFW50bf8pkAp6a.woff2) format('woff2');
+            unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+
+        /* latin */
+        @font-face {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            src: local('Open Sans'), local('OpenSans'), url(//fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFVZ0bf8pkAg.woff2) format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+    </style>
+    <link rel="stylesheet"
+        href="https://ssl.gstatic.com/accounts/static/_/ss/k=gaia.gaiafe_signin.f7KcPVkWDTQ.L.W.O/am=IwAAAAAAAAAAABwM/d=0/ct=zgms/rs=ABkqax1AMSHUDYSQIeDEPDBuaYd5F2NOlw"
+        type="text/css">
+
+
+
+</head>
+
+<body id="yDmH0d">
+    <div class="s2h6df">
+        <div class="JYXKFb IA6off">
+            <div class="ql1pVb ZnXjYc EaNIqc">
+                <div class="omTHz" aria-label="Google"></div>
+            </div>
+        </div>
+        <div class="RgEUV ZnXjYc EaNIqc JhUD8d">
+            <div class="glT6eb">
+                <div jsname="IDL96d">
+                    <h1>Número verificado</h1>
+                </div>
+            </div>
+            <div class="LJtPoc snxTqc">
+                <p id="main_explanation">Accediste correctamente.</p>
+                <p id="suspicious_activity"></p>
+                <p id="paa"></p>
+                <p id="instructions">Como ingresaste tu contraseña actual, puedes continuar a tu cuenta de Google.
+                    Puedes cambiar tu contraseña cuando lo desees.</p>
+                <p id="button"><a id="continue_button" href="../awareness.html" jsname="I7q3Dc"
+                        class="MK9CEd MVpUfe">Continuar</a>
+                    <p>
+            </div>
+            <div class="Y9EWBd">
+                <p class="c9ycOd"><a id="another-link"
+                        href="https://myaccount.google.com/signinoptions/password?authuser=0&amp;hl=es-419&amp;continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1%26authuser%3D0&amp;rapt=AEjHL4MR35HxQHWo90QvdSjU7IIZdGDVrII1B9JbeWRxYkOjNOUmbaV0Z2OfzJQuSk94mupHFj3nxne9zuohJSBEoYEIhvPmkA">Cambiar
+                        contraseña</a></p>
+                <p>Una sola cuenta de Google para todos los servicios de Google</p>
+                <div class="laucO"></div>
+            </div>
+        </div>
+        <div class="zOB73">
+            <div class="SEK88d ZnXjYc EaNIqc">
+                <ul id="footer-list">
+                    <li>Google</li>
+                    <li><a href="https://accounts.google.com/TOS?loc=MX&amp;hl=es-419&amp;privacy=true"
+                            target="_blank">Privacidad</a></li>
+                    <li><a href="https://accounts.google.com/TOS?loc=MX&amp;hl=es-419" target="_blank">Condiciones</a>
+                    </li>
+                </ul>
+                <div id="lang-vis-control" jscontroller="fBrDlb" jsaction="change:iktSbe"><span id="lang-chooser-wrap"
+                        class="KQh9Y"><label for="lang-chooser"><img
+                                src="//ssl.gstatic.com/images/icons/ui/common/universal_language_settings-21.png"
+                                alt="Cambiar de idioma"></label><select id="lang-chooser" class="BTDeVb" jsname="J2uaq"
+                            name="lang-chooser">
+                            <option value="af">‪Afrikaans‬</option>
+                            <option value="az">‪azərbaycan‬</option>
+                            <option value="ca">‪català‬</option>
+                            <option value="cs">‪Čeština‬</option>
+                            <option value="da">‪Dansk‬</option>
+                            <option value="de">‪Deutsch‬</option>
+                            <option value="et">‪eesti‬</option>
+                            <option value="en-GB">‪English (United Kingdom)‬</option>
+                            <option value="en">‪English (United States)‬</option>
+                            <option value="es">‪Español (España)‬</option>
+                            <option value="es-419" selected="selected">‪Español (Latinoamérica)‬</option>
+                            <option value="eu">‪euskara‬</option>
+                            <option value="fil">‪Filipino‬</option>
+                            <option value="fr-CA">‪Français (Canada)‬</option>
+                            <option value="fr">‪Français (France)‬</option>
+                            <option value="gl">‪galego‬</option>
+                            <option value="hr">‪Hrvatski‬</option>
+                            <option value="in">‪Indonesia‬</option>
+                            <option value="zu">‪isiZulu‬</option>
+                            <option value="is">‪íslenska‬</option>
+                            <option value="it">‪Italiano‬</option>
+                            <option value="sw">‪Kiswahili‬</option>
+                            <option value="lv">‪latviešu‬</option>
+                            <option value="lt">‪lietuvių‬</option>
+                            <option value="hu">‪magyar‬</option>
+                            <option value="ms">‪Melayu‬</option>
+                            <option value="nl">‪Nederlands‬</option>
+                            <option value="no">‪norsk‬</option>
+                            <option value="pl">‪polski‬</option>
+                            <option value="pt">‪Português (Brasil)‬</option>
+                            <option value="pt-PT">‪Português (Portugal)‬</option>
+                            <option value="ro">‪română‬</option>
+                            <option value="sk">‪Slovenčina‬</option>
+                            <option value="sl">‪slovenščina‬</option>
+                            <option value="fi">‪Suomi‬</option>
+                            <option value="sv">‪Svenska‬</option>
+                            <option value="vi">‪Tiếng Việt‬</option>
+                            <option value="tr">‪Türkçe‬</option>
+                            <option value="el">‪Ελληνικά‬</option>
+                            <option value="bg">‪български‬</option>
+                            <option value="mn">‪монгол‬</option>
+                            <option value="ru">‪Русский‬</option>
+                            <option value="sr">‪српски‬</option>
+                            <option value="uk">‪Українська‬</option>
+                            <option value="ka">‪ქართული‬</option>
+                            <option value="hy">‪հայերեն‬</option>
+                            <option value="iw">‫עברית‬‎</option>
+                            <option value="ur">‫اردو‬‎</option>
+                            <option value="ar">‫العربية‬‎</option>
+                            <option value="fa">‫فارسی‬‎</option>
+                            <option value="am">‪አማርኛ‬</option>
+                            <option value="ne">‪नेपाली‬</option>
+                            <option value="mr">‪मराठी‬</option>
+                            <option value="hi">‪हिन्दी‬</option>
+                            <option value="bn">‪বাংলা‬</option>
+                            <option value="gu">‪ગુજરાતી‬</option>
+                            <option value="ta">‪தமிழ்‬</option>
+                            <option value="te">‪తెలుగు‬</option>
+                            <option value="kn">‪ಕನ್ನಡ‬</option>
+                            <option value="ml">‪മലയാളം‬</option>
+                            <option value="si">‪සිංහල‬</option>
+                            <option value="th">‪ไทย‬</option>
+                            <option value="lo">‪ລາວ‬</option>
+                            <option value="my">‪မြန်မာ‬</option>
+                            <option value="km">‪ខ្មែរ‬</option>
+                            <option value="ko">‪한국어‬</option>
+                            <option value="zh-HK">‪中文（香港）‬</option>
+                            <option value="ja">‪日本語‬</option>
+                            <option value="zh-CN">‪简体中文‬</option>
+                            <option value="zh-TW">‪繁體中文‬</option>
+                        </select></span></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+<div class="lDwpOe"></div>
+</body>
+
+</html>
