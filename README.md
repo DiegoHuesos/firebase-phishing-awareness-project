@@ -2,6 +2,39 @@
 
 This 2020 Spanish-language project used simulated account alerts and recovery pages to teach people how to recognize phishing. The examples borrow the appearance of familiar brands. The [educational debrief, “Protege tu información en línea”](public/awareness.html), explains the simulation and gives readers advice for recognizing fraudulent messages.
 
+## Screenshots
+
+The Spanish-language debrief explains the exercise and gives readers advice on spotting phishing. Select a screenshot to see it at full size. The pages were captured locally with external requests blocked, so some third-party images and styles are absent.
+
+[![Educational debrief with the campaign explanation and advice for recognizing fraudulent messages](docs/screenshots/awareness.png)](docs/screenshots/awareness.png)
+
+### Facebook simulation
+
+| Unusual sign-in alert | Sign-in review |
+| --- | --- |
+| [![Simulated Facebook email about an unfamiliar sign-in](docs/screenshots/facebook-alert.png)](docs/screenshots/facebook-alert.png) | [![Facebook recovery template showing the example sign-in details](docs/screenshots/facebook-recovery.png)](docs/screenshots/facebook-recovery.png) |
+
+### Gmail simulation
+
+| Password-change notification | Recovery email prompt |
+| --- | --- |
+| [![Simulated Gmail password-change email](docs/screenshots/gmail-alert.png)](docs/screenshots/gmail-alert.png) | [![Account recovery screen asking for an email address](docs/screenshots/gmail-recovery-email.png)](docs/screenshots/gmail-recovery-email.png) |
+| **Previous password prompt** | **Verification message** |
+| [![Recovery screen asking for the last remembered password](docs/screenshots/gmail-recovery-password.png)](docs/screenshots/gmail-recovery-password.png) | [![Final recovery screen displaying a verification message](docs/screenshots/gmail-recovery-confirmation.png)](docs/screenshots/gmail-recovery-confirmation.png) |
+
+### Santander simulation
+
+[![Simulated bank alert claiming that the recipient’s account is at risk](docs/screenshots/santander-alert.png)](docs/screenshots/santander-alert.png)
+
+<details>
+<summary>Campaign index and 404 page</summary>
+
+| Campaign index | Page not found |
+| --- | --- |
+| [![Local index listing the seven simulation pages](docs/screenshots/campaign-index.png)](docs/screenshots/campaign-index.png) | [![The project's 404 page](docs/screenshots/not-found.png)](docs/screenshots/not-found.png) |
+
+</details>
+
 ## How Firebase fits into the project
 
 ```mermaid
