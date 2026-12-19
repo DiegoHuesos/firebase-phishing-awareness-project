@@ -19,36 +19,72 @@
       <h1>Cambio de contraseña</h1>
       <p class="lead">Un aviso de Gmail anuncia un cambio de contraseña. Sigue el recorrido y fíjate en el momento en que el aviso empieza a pedirte información.</p>
     </div>
-    <section class="steps" aria-label="Análisis de las capturas">
+    <section class="steps" aria-label="Análisis del caso">
       <details name="capturas" open>
         <summary><span class="step-no">1 / 4</span>El correo de aviso</summary>
         <div class="evidence">
-          <figure><a href="../capturas/gmail-alert.png"><img src="../capturas/gmail-alert.png" alt="Captura de la simulación de Google · Gmail: el correo de aviso"></a>
-            <figcaption><a href="../capturas/gmail-alert.png">Ver captura a tamaño completo</a></figcaption></figure>
+          <figure>
+            <div class="study-screen">
+              <div class="study-bar"><span>Google · Gmail</span><strong>Simulación educativa</strong></div>
+              <div class="study-body">
+                <p class="study-label">Correo recibido</p>
+                <h3>Se cambió tu contraseña</h3>
+                <div class="message-slip"><span>Asunto del correo</span><strong>Cambio de contraseña</strong><p>El aviso invita a recuperar la cuenta desde el propio mensaje.</p></div>
+              </div>
+            </div>
+            <figcaption><a href="../capturas/gmail-alert.png">Comparar con la captura original de 2020</a></figcaption>
+          </figure>
           <aside><h2>Qué observar</h2><p>El mensaje afirma que alguien cambió tu contraseña. Antes de seguir el enlace, abre tu cuenta desde la aplicación que ya usas y consulta su actividad.</p></aside>
         </div>
       </details>
       <details name="capturas">
         <summary><span class="step-no">2 / 4</span>La solicitud de correo</summary>
         <div class="evidence">
-          <figure><a href="../capturas/gmail-recovery-email.png"><img src="../capturas/gmail-recovery-email.png" alt="Captura de la simulación de Google · Gmail: la solicitud de correo"></a>
-            <figcaption><a href="../capturas/gmail-recovery-email.png">Ver captura a tamaño completo</a></figcaption></figure>
+          <figure>
+            <div class="study-screen">
+              <div class="study-bar"><span>Google · Gmail</span><strong>Simulación educativa</strong></div>
+              <div class="study-body">
+                <p class="study-label">Identificación</p>
+                <h3>La página pide un correo</h3>
+                <dl class="sample-rows"><div><dt>Dato solicitado</dt><dd>Dirección de correo</dd></div><div><dt>Ejemplo ficticio</dt><dd class="mono">persona@example.invalid</dd></div></dl>
+              </div>
+            </div>
+            <figcaption><a href="../capturas/gmail-recovery-email.png">Comparar con la captura original de 2020</a></figcaption>
+          </figure>
           <aside><h2>Qué observar</h2><p>El enlace conduce a una pantalla que solicita una dirección de correo. El logotipo por sí solo no demuestra quién controla esa página.</p></aside>
         </div>
       </details>
       <details name="capturas">
         <summary><span class="step-no">3 / 4</span>La contraseña anterior</summary>
         <div class="evidence">
-          <figure><a href="../capturas/gmail-recovery-password.png"><img src="../capturas/gmail-recovery-password.png" alt="Captura de la simulación de Google · Gmail: la contraseña anterior"></a>
-            <figcaption><a href="../capturas/gmail-recovery-password.png">Ver captura a tamaño completo</a></figcaption></figure>
+          <figure>
+            <div class="study-screen">
+              <div class="study-bar"><span>Google · Gmail</span><strong>Simulación educativa</strong></div>
+              <div class="study-body">
+                <p class="study-label">Recuperación</p>
+                <h3>De identificarte a pedirte un secreto</h3>
+                <ol class="sequence"><li><span>Paso anterior</span><strong>Correo electrónico</strong></li><li><span>Ahora solicita</span><strong>Una contraseña anterior</strong></li></ol>
+              </div>
+            </div>
+            <figcaption><a href="../capturas/gmail-recovery-password.png">Comparar con la captura original de 2020</a></figcaption>
+          </figure>
           <aside><h2>Qué observar</h2><p>La página pide la última contraseña que recuerdes. Esa contraseña también puede dar acceso a otras cuentas donde la hayas reutilizado.</p></aside>
         </div>
       </details>
       <details name="capturas">
         <summary><span class="step-no">4 / 4</span>La supuesta verificación</summary>
         <div class="evidence">
-          <figure><a href="../capturas/gmail-recovery-confirmation.png"><img src="../capturas/gmail-recovery-confirmation.png" alt="Captura de la simulación de Google · Gmail: la supuesta verificación"></a>
-            <figcaption><a href="../capturas/gmail-recovery-confirmation.png">Ver captura a tamaño completo</a></figcaption></figure>
+          <figure>
+            <div class="study-screen">
+              <div class="study-bar"><span>Google · Gmail</span><strong>Simulación educativa</strong></div>
+              <div class="study-body">
+                <p class="study-label">Confirmación</p>
+                <h3>Una afirmación en pantalla</h3>
+                <blockquote class="quoted"><p>«Número verificado»</p><cite>Mensaje de la simulación</cite></blockquote>
+              </div>
+            </div>
+            <figcaption><a href="../capturas/gmail-recovery-confirmation.png">Comparar con la captura original de 2020</a></figcaption>
+          </figure>
           <aside><h2>Qué observar</h2><p>La última pantalla dice «Número verificado». Ese texto lo elige quien creó la página y por sí solo no demuestra que la cuenta esté protegida.</p></aside>
         </div>
       </details>

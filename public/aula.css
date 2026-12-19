@@ -72,6 +72,32 @@ summary { padding: 1.15rem .4rem; font-weight: 650; font-size: 1.1rem; cursor: p
 .evidence { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); align-items: start; gap: 2rem; padding: .3rem .4rem 1.5rem; }
 figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .5rem; }
 figcaption { margin-top: .6rem; font-size: .85rem; }
+.study-screen { overflow: hidden; border: 1px solid var(--tone); border-radius: .85rem; background: #fffef9; }
+.study-bar { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding: .75rem 1.25rem; background: var(--tone); color: white; }
+.study-bar span { font-weight: 700; }
+.study-bar strong { font: 600 .78rem/1.5 ui-monospace, monospace; }
+.study-body { padding: clamp(1.15rem,3vw,2.3rem); }
+.study-label,.message-slip > span,.sequence span { color: var(--tone); font: 650 .8rem/1.5 ui-monospace, monospace; }
+.study-label { text-transform: uppercase; letter-spacing: .09em; }
+.study-body h3 { margin: .45rem 0 1.4rem; max-width: 24ch; font: 500 clamp(1.6rem,3.15vw,2.8rem)/1.1 Georgia, serif; letter-spacing: -.04em; }
+.message-slip,.quoted,.sequence,.sample-rows { margin: 0; background: var(--tint); border-radius: .4rem; }
+.message-slip,.quoted { padding: 1.25rem; border-inline-start: .3rem solid var(--tone); }
+.message-slip strong { display: block; margin-block: .3rem; }
+.quoted p { font: italic 500 clamp(1.55rem,3vw,2.6rem)/1.2 Georgia, serif; color: var(--tone); }
+.quoted cite { display: block; margin-top: .65rem; font-size: .85rem; font-style: normal; }
+.sample-rows { padding: .35rem 1rem; }
+.sample-rows div { display: grid; grid-template-columns: 1fr 1.6fr; gap: .35rem 1rem; padding-block: .7rem; align-items: baseline; }
+.sample-rows div + div { border-top: 1px solid var(--line); }
+.sample-rows dt { font-size: .9rem; }
+.sample-rows dd { margin: 0; font-weight: 650; overflow-wrap: anywhere; }
+.mono { font-family: ui-monospace,monospace; }
+.sequence { padding: 1rem 1rem 1rem 2.8rem; }
+.sequence li { padding-inline-start: .3rem; }
+.sequence li + li { margin-top: .8rem; }
+.sequence span,.sequence strong { display: block; }
+@media (max-width: 28rem) {
+  .sample-rows div { grid-template-columns: 1fr; }
+}
 aside { border-radius: .65rem; padding: 1.4rem; background: var(--tint); color: var(--tone); }
 aside h2 { font-size: 1.65rem; margin-bottom: .55rem; }
 @media (max-width: 45rem) {

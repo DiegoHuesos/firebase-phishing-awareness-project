@@ -4,13 +4,13 @@ This 2020 Spanish-language project used simulated account alerts and recovery pa
 
 ## Browse the case studies
 
-The Spanish-language **Aula de seguridad** presents the Google, Facebook and Santander examples as annotated screenshots. Open a step to read what to look for, or select the screenshot to inspect it at full size. The original 2020 HTML templates are in `public/Templates/`.
+The Spanish-language **Aula de seguridad** walks through three cases. The Google and Facebook steps present the original prompts as illustrated study panels. Each panel links to its 2020 screenshot for comparison. The Santander case annotates the original bank alert. The historical HTML templates are in `public/Templates/`.
 
 To preview the classroom locally, run `python -m http.server 8000 --bind 127.0.0.1 --directory public` from the repository root and open [the local homepage](http://127.0.0.1:8000/).
 
 ## Screenshots
 
-The classroom opens with three case studies. Each step pairs an original campaign image with a **Qué observar** panel explaining a warning sign. Select a preview to read the full screen.
+The classroom opens with three case studies. Each step includes a **Qué observar** note explaining a warning sign. Select a preview to read the full screen.
 
 [![Aula de seguridad homepage with the three case studies](docs/screenshots/campaign-index.png)](docs/screenshots/campaign-index.png)
 
