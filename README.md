@@ -18,9 +18,9 @@ The classroom opens with three case studies. Each step includes a **Qué observa
 
 #### Password-change notification
 
-[![A simulated Gmail message reports that the account password has changed.](docs/screenshots/classroom/google-1.png)](docs/screenshots/classroom/google-1.png)
+[![The Google logo appears above “Se cambió tu contraseña” in the simulated Gmail alert.](docs/screenshots/classroom/google-1.png)](docs/screenshots/classroom/google-1.png)
 
-An unexpected password change is worth checking. Open the account directly to review its activity.
+This preview uses the Google logo from the recovery screen shown below. If you receive an unexpected password-change notice, open your account directly to check its activity.
 
 #### Recovery email prompt
 
