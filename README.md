@@ -2,6 +2,12 @@
 
 This 2020 Spanish-language project used simulated account alerts and recovery pages to teach people how to recognize phishing. The examples borrow the appearance of familiar brands. The [educational debrief, “Protege tu información en línea”](public/awareness.html), explains the simulation and gives readers advice for recognizing fraudulent messages.
 
+## Browse the case studies
+
+The Spanish-language **Aula de seguridad** presents the Google, Facebook and Santander examples as annotated screenshots. Open a step to read what to look for, or select the screenshot to inspect it at full size. The original 2020 HTML templates are in `public/Templates/`.
+
+To preview the classroom locally, run `python -m http.server 8000 --bind 127.0.0.1 --directory public` from the repository root and open [the local homepage](http://127.0.0.1:8000/).
+
 ## Screenshots
 
 The Spanish-language debrief explains the exercise and gives readers advice on spotting phishing. Select a screenshot to see it at full size. The pages were captured locally with external requests blocked, so some third-party images and styles are absent.
@@ -31,7 +37,7 @@ The Spanish-language debrief explains the exercise and gives readers advice on s
 
 | Campaign index | Page not found |
 | --- | --- |
-| [![Local index listing the seven simulation pages](docs/screenshots/campaign-index.png)](docs/screenshots/campaign-index.png) | [![The project's 404 page](docs/screenshots/not-found.png)](docs/screenshots/not-found.png) |
+| [![Aula de seguridad homepage with the three case studies](docs/screenshots/campaign-index.png)](docs/screenshots/campaign-index.png) | [![The project's 404 page](docs/screenshots/not-found.png)](docs/screenshots/not-found.png) |
 
 </details>
 
@@ -49,6 +55,8 @@ flowchart LR
 [Firebase Hosting](firebase.json) serves the static HTML in `public/`, including the simulations and the debrief. Several pages make an HTTP request when they load. The corresponding [Cloud Function](functions/index.js) uses the Firebase Admin SDK to increment a counter in Firebase Realtime Database. Each increment runs as a transaction so that simultaneous requests can both be counted.
 
 ## What the counters measure
+
+Opening a case study or expanding a screenshot in the classroom does not increment a counter. The table describes requests from the original templates and the educational debrief.
 
 | Part of the exercise | What gets counted |
 | --- | --- |
