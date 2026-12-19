@@ -16,17 +16,43 @@ The classroom opens with three case studies. Each step includes a **Qué observa
 
 ### Google · Gmail
 
-| Password-change notification | Recovery email prompt |
-| --- | --- |
-| [![Google classroom showing the notification and guidance on checking account activity](docs/screenshots/classroom/google-1.png)](docs/screenshots/classroom/google-1.png) | [![Google classroom explaining why a logo cannot verify the email prompt](docs/screenshots/classroom/google-2.png)](docs/screenshots/classroom/google-2.png) |
-| **Previous password prompt** | **Verification message** |
-| [![Google classroom discussing the risk of sharing a previous password](docs/screenshots/classroom/google-3.png)](docs/screenshots/classroom/google-3.png) | [![Google classroom examining the final verification claim](docs/screenshots/classroom/google-4.png)](docs/screenshots/classroom/google-4.png) |
+#### Password-change notification
+
+[![A simulated Gmail message reports that the account password has changed.](public/capturas/gmail-alert.png)](public/capturas/gmail-alert.png)
+
+An unexpected password change is worth checking. Open the account directly to review its activity.
+
+#### Recovery email prompt
+
+[![The recovery screen asks for an email address.](public/capturas/gmail-recovery-email.png)](public/capturas/gmail-recovery-email.png)
+
+A familiar logo alone cannot tell you who operates the page.
+
+#### Previous password prompt
+
+[![A password field asks for the last password the reader remembers.](public/capturas/gmail-recovery-password.png)](public/capturas/gmail-recovery-password.png)
+
+An old password can still expose another account if you reused it.
+
+#### Verification message
+
+[![The final screen displays the words “Número verificado”.](public/capturas/gmail-recovery-confirmation.png)](public/capturas/gmail-recovery-confirmation.png)
+
+The page itself supplies this confirmation. It offers no independent evidence that the account is secure.
 
 ### Facebook
 
-| Unusual sign-in alert | Sign-in review |
-| --- | --- |
-| [![Facebook classroom explaining how the alert creates urgency](docs/screenshots/classroom/facebook-1.png)](docs/screenshots/classroom/facebook-1.png) | [![Facebook classroom examining the location and browser details in the alert](docs/screenshots/classroom/facebook-2.png)](docs/screenshots/classroom/facebook-2.png) |
+#### Unusual sign-in alert
+
+[![A simulated Facebook email asks whether the reader recognizes a sign-in.](public/capturas/facebook-alert.png)](public/capturas/facebook-alert.png)
+
+The question invites a quick reply. Check recent activity directly in the app.
+
+#### Sign-in review
+
+[![The review screen lists an example location, browser and IP address.](public/capturas/facebook-recovery.png)](public/capturas/facebook-recovery.png)
+
+Specific details make a message feel personal. They do not establish who sent it.
 
 ### Santander
 
