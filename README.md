@@ -10,7 +10,7 @@ To preview the classroom locally, run `python -m http.server 8000 --bind 127.0.0
 
 ## Screenshots
 
-The classroom opens with three case studies. Each step includes a **Qué observar** note explaining a warning sign. Select a preview to read the full screen.
+The classroom opens with three case studies. Each step includes a **Qué observar** note explaining a warning sign. The six desktop captures below show the Google and Facebook case pages with one step expanded at a time. Select a preview to open the full-size page capture.
 
 [![Aula de seguridad homepage with the three case studies](docs/screenshots/campaign-index.png)](docs/screenshots/campaign-index.png)
 
@@ -18,25 +18,25 @@ The classroom opens with three case studies. Each step includes a **Qué observa
 
 #### Password-change notification
 
-[![A simulated Gmail message reports that the account password has changed.](public/capturas/gmail-alert.png)](public/capturas/gmail-alert.png)
+[![A simulated Gmail message reports that the account password has changed.](docs/screenshots/classroom/google-1.png)](docs/screenshots/classroom/google-1.png)
 
 An unexpected password change is worth checking. Open the account directly to review its activity.
 
 #### Recovery email prompt
 
-[![The recovery screen asks for an email address.](public/capturas/gmail-recovery-email.png)](public/capturas/gmail-recovery-email.png)
+[![The recovery screen asks for an email address.](docs/screenshots/classroom/google-2.png)](docs/screenshots/classroom/google-2.png)
 
 A familiar logo alone cannot tell you who operates the page.
 
 #### Previous password prompt
 
-[![A password field asks for the last password the reader remembers.](public/capturas/gmail-recovery-password.png)](public/capturas/gmail-recovery-password.png)
+[![A password field asks for the last password the reader remembers.](docs/screenshots/classroom/google-3.png)](docs/screenshots/classroom/google-3.png)
 
 An old password can still expose another account if you reused it.
 
 #### Verification message
 
-[![The final screen displays the words “Número verificado”.](public/capturas/gmail-recovery-confirmation.png)](public/capturas/gmail-recovery-confirmation.png)
+[![The final screen displays the words “Número verificado”.](docs/screenshots/classroom/google-4.png)](docs/screenshots/classroom/google-4.png)
 
 The page itself supplies this confirmation. It offers no independent evidence that the account is secure.
 
@@ -44,13 +44,13 @@ The page itself supplies this confirmation. It offers no independent evidence th
 
 #### Unusual sign-in alert
 
-[![A simulated Facebook email asks whether the reader recognizes a sign-in.](public/capturas/facebook-alert.png)](public/capturas/facebook-alert.png)
+[![A simulated Facebook email asks whether the reader recognizes a sign-in.](docs/screenshots/classroom/facebook-1.png)](docs/screenshots/classroom/facebook-1.png)
 
 The question invites a quick reply. Check recent activity directly in the app.
 
 #### Sign-in review
 
-[![The review screen lists an example location, browser and IP address.](public/capturas/facebook-recovery.png)](public/capturas/facebook-recovery.png)
+[![The review screen lists an example location, browser and IP address.](docs/screenshots/classroom/facebook-2.png)](docs/screenshots/classroom/facebook-2.png)
 
 Specific details make a message feel personal. They do not establish who sent it.
 
