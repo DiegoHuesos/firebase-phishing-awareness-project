@@ -5,9 +5,10 @@
 //  response.send("Hello from Firebase!");
 // });
 
-const functions = require("firebase-functions");
-const admin = require("firebase-admin");
-admin.initializeApp();
+const functions = require("firebase-functions/v1");
+const { initializeApp } = require("firebase-admin/app");
+const { getDatabase } = require("firebase-admin/database");
+initializeApp();
 
 /**
  * Fetch the counter and update it
@@ -24,7 +25,7 @@ admin.initializeApp();
  */
 
 exports.facebookAlert = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/fbAlert");
+    const counterRef = getDatabase().ref("/fbAlert");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
@@ -32,7 +33,7 @@ exports.facebookAlert = functions.https.onRequest((req, context) => {
 });
 
 exports.facebookRecovery = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/fbRecovery");
+    const counterRef = getDatabase().ref("/fbRecovery");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
@@ -40,7 +41,7 @@ exports.facebookRecovery = functions.https.onRequest((req, context) => {
 });
 
 exports.gmailOne = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/gmailOne");
+    const counterRef = getDatabase().ref("/gmailOne");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
@@ -48,7 +49,7 @@ exports.gmailOne = functions.https.onRequest((req, context) => {
 });
 
 exports.gmailTwo = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/gmailTwo");
+    const counterRef = getDatabase().ref("/gmailTwo");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
@@ -56,7 +57,7 @@ exports.gmailTwo = functions.https.onRequest((req, context) => {
 });
 
 exports.gmailThree = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/gmailThree");
+    const counterRef = getDatabase().ref("/gmailThree");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
@@ -64,7 +65,7 @@ exports.gmailThree = functions.https.onRequest((req, context) => {
 });
 
 exports.gmailThree = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/gmailThree");
+    const counterRef = getDatabase().ref("/gmailThree");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
@@ -72,7 +73,7 @@ exports.gmailThree = functions.https.onRequest((req, context) => {
 });
 
 exports.santander = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/santander");
+    const counterRef = getDatabase().ref("/santander");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
@@ -80,7 +81,7 @@ exports.santander = functions.https.onRequest((req, context) => {
 });
 
 exports.awareness = functions.https.onRequest((req, context) => {
-    const counterRef = admin.database().ref("/awareness");
+    const counterRef = getDatabase().ref("/awareness");
     return counterRef
         .transaction(current => {
             return (current || 0) + 1;
