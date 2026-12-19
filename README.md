@@ -10,34 +10,32 @@ To preview the classroom locally, run `python -m http.server 8000 --bind 127.0.0
 
 ## Screenshots
 
-The Spanish-language debrief explains the exercise and gives readers advice on spotting phishing. Select a screenshot to see it at full size. The pages were captured locally with external requests blocked, so some third-party images and styles are absent.
+The classroom opens with three case studies. Each step pairs an original campaign image with a **Qué observar** panel explaining a warning sign. Select a preview to read the full screen.
 
-[![Educational debrief with the campaign explanation and advice for recognizing fraudulent messages](docs/screenshots/awareness.png)](docs/screenshots/awareness.png)
+[![Aula de seguridad homepage with the three case studies](docs/screenshots/campaign-index.png)](docs/screenshots/campaign-index.png)
 
-### Facebook simulation
-
-| Unusual sign-in alert | Sign-in review |
-| --- | --- |
-| [![Simulated Facebook email about an unfamiliar sign-in](docs/screenshots/facebook-alert.png)](docs/screenshots/facebook-alert.png) | [![Facebook recovery template showing the example sign-in details](docs/screenshots/facebook-recovery.png)](docs/screenshots/facebook-recovery.png) |
-
-### Gmail simulation
+### Google · Gmail
 
 | Password-change notification | Recovery email prompt |
 | --- | --- |
-| [![Simulated Gmail password-change email](docs/screenshots/gmail-alert.png)](docs/screenshots/gmail-alert.png) | [![Account recovery screen asking for an email address](docs/screenshots/gmail-recovery-email.png)](docs/screenshots/gmail-recovery-email.png) |
+| [![Google classroom showing the notification and guidance on checking account activity](docs/screenshots/classroom/google-1.png)](docs/screenshots/classroom/google-1.png) | [![Google classroom explaining why a logo cannot verify the email prompt](docs/screenshots/classroom/google-2.png)](docs/screenshots/classroom/google-2.png) |
 | **Previous password prompt** | **Verification message** |
-| [![Recovery screen asking for the last remembered password](docs/screenshots/gmail-recovery-password.png)](docs/screenshots/gmail-recovery-password.png) | [![Final recovery screen displaying a verification message](docs/screenshots/gmail-recovery-confirmation.png)](docs/screenshots/gmail-recovery-confirmation.png) |
+| [![Google classroom discussing the risk of sharing a previous password](docs/screenshots/classroom/google-3.png)](docs/screenshots/classroom/google-3.png) | [![Google classroom examining the final verification claim](docs/screenshots/classroom/google-4.png)](docs/screenshots/classroom/google-4.png) |
 
-### Santander simulation
+### Facebook
 
-[![Simulated bank alert claiming that the recipient’s account is at risk](docs/screenshots/santander-alert.png)](docs/screenshots/santander-alert.png)
+| Unusual sign-in alert | Sign-in review |
+| --- | --- |
+| [![Facebook classroom explaining how the alert creates urgency](docs/screenshots/classroom/facebook-1.png)](docs/screenshots/classroom/facebook-1.png) | [![Facebook classroom examining the location and browser details in the alert](docs/screenshots/classroom/facebook-2.png)](docs/screenshots/classroom/facebook-2.png) |
+
+### Santander
+
+[![Santander classroom discussing the urgent request to update account details](docs/screenshots/classroom/santander-1.png)](docs/screenshots/classroom/santander-1.png)
 
 <details>
-<summary>Campaign index and 404 page</summary>
+<summary>Original campaign material</summary>
 
-| Campaign index | Page not found |
-| --- | --- |
-| [![Aula de seguridad homepage with the three case studies](docs/screenshots/campaign-index.png)](docs/screenshots/campaign-index.png) | [![The project's 404 page](docs/screenshots/not-found.png)](docs/screenshots/not-found.png) |
+The classroom uses [these seven original screenshots](public/capturas/) as examples. The project also includes an [educational debrief](docs/screenshots/awareness.png) and a [404 page](docs/screenshots/not-found.png).
 
 </details>
 
